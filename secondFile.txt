@@ -1,9 +1,11 @@
 another line 1
 another line 2
 line 3 edited
+another line 3 some changes added
 another line 4
 another line 5
 another line 6
+another line 7 OK
 line 7 edited
 another line 8
 another line 9
